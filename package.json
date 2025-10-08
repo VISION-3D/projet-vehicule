@@ -1,0 +1,17 @@
+{
+  "name": "projet-vehicule",
+  "version": "1.0.0",
+  "description": "Projet TypeScript démontrant l'utilisation d'une interface Vehicule et d'une classe Voiture",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "author": "Saliou Sene",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.x.x"
+  }
+}
